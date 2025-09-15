@@ -1,0 +1,17 @@
+
+
+
+#footer{
+    width: 100%;
+    height: 100px;
+    background-color: lightblue;
+}
+#content
+{
+    padding: 30px;
+}
+
+h1{
+    text-align: center;
+    color: navy;
+}
